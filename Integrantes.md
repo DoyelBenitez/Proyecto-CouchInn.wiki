@@ -1,3 +1,3 @@
-Benitez Doyel
+Benitez Doyel Mail: doyel_river@hotmail.com
 Nahuel Aparicio 
-Yamila Goicochea
+Yamila Goicoechea Mail: yamilag91@hotmail.com
