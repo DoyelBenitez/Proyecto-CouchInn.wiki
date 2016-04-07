@@ -1,4 +1,19 @@
--Hoy 05/04/16 se envió entrevista y cuestionario al cliente con el fin de obtener los últimos detalles
+
+-18/3/16: hoy nos reunimos por primera ves con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a llenar el SRS.
+
+23/3/16: hoy el equipo se reunió para revisar nuevamente la 1ra entrevista y evaluar las preguntas de la 2da entrevista. También se reviso el SRS
+
+30/3/16: hoy el equipo se reunió para comprobar nuevamente la entrevista 2 antes de presentársela al cliente.
+
+1/4/16: hoy el equipo se reunió nuevamente con el cliente y presento la 2da entrevista.
+
+4/4/16: hoy el equipo se reunió a evaluar la 2da entrevista y realizar una 3ra y ultima entrevista. También se realizo un cuestionario para los Usuarios del cliente.
+
+-Hoy 05/04/16 se envió la 3ra entrevista y cuestionario al cliente con el fin de obtener los últimos detalles
 del sistema en la etapa de entrevistas
 
 -En el día 5/4/16 se recibió la respuesta de la entrevista y el cuestionario enviado al cliente.
+
+-6/4/16: hoy el equipo se reunió y se termino de acomodar los últimos detalles del SRS y se evaluó el cuestionario y la 3ra entrevista.
+
+-6/4/16: Se envio las entrevista, cuestionario y el SRS.
