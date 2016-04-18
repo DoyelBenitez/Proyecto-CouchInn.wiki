@@ -1,5 +1,5 @@
 
-**18/3/16**: Hoy nos reunimos por primera ves con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a llenar el SRS.
+**18/3/16**: Hoy nos reunimos por primera vez con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a llenar el SRS.
 
 **23/3/16**: El equipo se reunió para revisar nuevamente la 1ra entrevista y evaluar las preguntas de la 2da entrevista. También se reviso el SRS
 
@@ -24,4 +24,4 @@ del sistema en la etapa de entrevistas
 
 16/04/16: El equipo se reunió para terminar la re-entrega
 
-17/04/16: Se reviso nuevamente el SRS y se siguió con el modelo conceptual. 
+17/04/16: Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección. Se corrigio el modelo conceptual y se armaron las historias de usuario( faltan completar algunas pruebas de aceptación)
