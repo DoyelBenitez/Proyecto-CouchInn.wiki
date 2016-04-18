@@ -21,3 +21,7 @@ del sistema en la etapa de entrevistas
 **13/04/16**: Reunión de grupo para repartir tareas a encuentro con el cliente del 15/04/2016 y para corregir el SRS.
 
 **15/04/16**: Presentación de primer Modelo Conceptual de la base de datos del sistema y consultadas algunas historias de usuario al cliente.
+
+16/04/16: El equipo se reunió para terminar la re-entrega
+
+17/04/16: Se reviso nuevamente el SRS y se siguió con el modelo conceptual. 
