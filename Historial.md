@@ -16,12 +16,14 @@ del sistema en la etapa de entrevistas.
 
 **6/4/16**: Hoy el equipo se reunió y se termino de acomodar los últimos detalles del SRS y se evaluó el cuestionario y la 3ra entrevista.
 
-**6/4/16**: Se envio las entrevista, cuestionario y el SRS.
+**6/4/16**: Se enviaron las entrevistas, cuestionario y el SRS.
 
 **13/04/16**: Reunión de grupo para repartir tareas a encuentro con el cliente del 15/04/2016 y para corregir el SRS.
 
-**15/04/16**: Presentación de primer Modelo Conceptual de la base de datos del sistema y consultadas algunas historias de usuario al cliente.
+**15/04/16**: Presentación del primer Modelo Conceptual de la base de datos del sistema y consulta de algunas historias de usuario al cliente.
 
-**16/04/16**: El equipo se reunió para terminar la re-entrega
+**16/04/16**: El equipo se reunió para terminar la re-entrega. Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección.
 
-**17/04/16**: Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección. Se corrigio el modelo conceptual y se armaron las historias de usuario( faltan completar algunas pruebas de aceptación)
+**17/04/16**:  Se corrigio el modelo conceptual y se armaron las historias de usuario( faltan completar algunas pruebas de aceptación)
+
+**18/04/16**: Se envio el SRS con sus respectivas correcciones.
