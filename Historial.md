@@ -29,3 +29,5 @@ del sistema en la etapa de entrevistas.
 **18/04/16**: Se envio el SRS con sus respectivas correcciones.
 
 **19/04/16**: Subido el Modelo Conceptual de la base de datos.
+
+**21/04/16**: Se le entrego al cliente el modelo conceptual, y se terminaron de definir las historias de usuario.
