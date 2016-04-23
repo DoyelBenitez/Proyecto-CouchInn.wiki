@@ -24,10 +24,12 @@ del sistema en la etapa de entrevistas.
 
 **16/04/16**: El equipo se reunió para terminar la re-entrega. Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección.
 
-**17/04/16**:  Se corrigio el modelo conceptual y se armaron las historias de usuario( faltan completar algunas pruebas de aceptación)
+**17/04/16**:  Se corrigio el modelo conceptual y se armaron las historias de usuario (faltan completar algunas pruebas de aceptación)
 
 **18/04/16**: Se envio el SRS con sus respectivas correcciones.
 
 **19/04/16**: Subido el Modelo Conceptual de la base de datos.
 
-**21/04/16**: Se le entrego al cliente el modelo conceptual, y se terminaron de definir las historias de usuario.
+**21/04/16**: Se le entrego al cliente el modelo conceptual, y se termino de completar las historias de usuario.
+
+**22/04/16**: Se dividieron las tareas para empezar a completar el Plan de Gestión de Proyecto.
