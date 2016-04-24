@@ -33,3 +33,5 @@ del sistema en la etapa de entrevistas.
 **21/04/16**: Se le entrego al cliente el modelo conceptual, y se termino de completar las historias de usuario.
 
 **22/04/16**: Se dividieron las tareas para empezar a completar el Plan de Gestión de Proyecto.
+
+24/04/16: Se empezó a completar el Plan de Gestión de Proyecto.
