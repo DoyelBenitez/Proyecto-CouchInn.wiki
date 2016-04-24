@@ -34,4 +34,4 @@ del sistema en la etapa de entrevistas.
 
 **22/04/16**: Se dividieron las tareas para empezar a completar el Plan de Gestión de Proyecto.
 
-24/04/16: Se empezó a completar el Plan de Gestión de Proyecto.
+**24/04/16: Se empezó a completar el Plan de Gestión de Proyecto.
