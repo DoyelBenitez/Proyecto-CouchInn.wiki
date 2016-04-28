@@ -1,4 +1,4 @@
-Benitez Doyel Mail: doyel_river@hotmail.com (Scrum Master)
+Benitez Doyel Mail: doyel_river@hotmail.com 
 
 Nahuel Aparicio Mail: nahuel94@gmail.com
 
