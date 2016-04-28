@@ -1,5 +1,5 @@
-Benitez Doyel Mail: doyel_river@hotmail.com 
+Benitez Doyel - Mail: doyel_river@hotmail.com 
 
-Nahuel Aparicio Mail: nahuel94@gmail.com
+Aparicio Nahuel - Mail: nahuel94@gmail.com
 
-Yamila Goicoechea Mail: yamilag91@hotmail.com
+Goicoechea Yamila - Mail: yamilag91@hotmail.com
