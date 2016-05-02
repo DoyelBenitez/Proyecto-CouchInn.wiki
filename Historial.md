@@ -37,3 +37,5 @@ del sistema en la etapa de entrevistas.
 **24/04/16**: Se empezó a completar el Plan de Gestión de Proyecto.
 
 **27/04/16**: Se modificaron y agregaron algunos items al PGP.
+
+**2/05/16**: Se agregaron nuevas historias de usuario a Pivotal. Se corrigió el PGP.
