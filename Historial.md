@@ -16,9 +16,9 @@ del sistema en la etapa de entrevistas.
 
 **6/4/16**: Hoy el equipo se reunió y se termino de acomodar los últimos detalles del SRS y se evaluó el cuestionario y la 3ra entrevista.
 
-**6/4/16**: Se enviaron las entrevistas, cuestionario y el SRS.
+**6/4/16**: Se enviaron las entrevistas, cuestionario y el SRS al cliente.
 
-**13/04/16**: Reunión de grupo para repartir tareas a encuentro con el cliente del 15/04/2016 y para corregir el SRS.
+**13/04/16**: Reunión de grupo para repartir tareas para el encuentro con el cliente del 15/04/2016 y para corregir el SRS.
 
 **15/04/16**: Presentación del primer Modelo Conceptual de la base de datos del sistema y consulta de algunas historias de usuario al cliente.
 
@@ -30,7 +30,7 @@ del sistema en la etapa de entrevistas.
 
 **19/04/16**: Subido el Modelo Conceptual de la base de datos.
 
-**21/04/16**: Se le entrego al cliente el modelo conceptual, y se termino de completar las historias de usuario.
+**21/04/16**: Se le entrego al cliente el modelo conceptual, y se terminaron de completar las historias de usuario.
 
 **22/04/16**: Se dividieron las tareas para empezar a completar el Plan de Gestión de Proyecto.
 
@@ -39,3 +39,5 @@ del sistema en la etapa de entrevistas.
 **27/04/16**: Se modificaron y agregaron algunos items al PGP.
 
 **2/05/16**: Se agregaron nuevas historias de usuario a Pivotal. Se corrigió el PGP.
+
+**4/05/16**: Se completo y envió el PGP al cliente.
