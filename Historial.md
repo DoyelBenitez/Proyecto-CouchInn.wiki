@@ -41,3 +41,5 @@ del sistema en la etapa de entrevistas.
 **2/05/16**: Se agregaron nuevas historias de usuario a Pivotal. Se corrigió el PGP.
 
 **4/05/16**: Se completo y envió el PGP al cliente.
+
+**6/05/16**: Se dividieron las tareas para completar el PGP (Tratamiento de Riesgos) y el documento de Diseño de Interfaz
