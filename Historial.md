@@ -43,3 +43,7 @@ del sistema en la etapa de entrevistas.
 **4/05/16**: Se completo y envió el PGP al cliente.
 
 **6/05/16**: Se dividieron las tareas para completar el PGP (Tratamiento de Riesgos) y el documento de Diseño de Interfaz
+
+**13/05/16**: Se completo el PGP de riesgos.
+
+**17/05/16**: Se agregaron algunos detalles en el documento de Diseño de Interfaz
