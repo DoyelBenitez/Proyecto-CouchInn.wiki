@@ -47,3 +47,5 @@ del sistema en la etapa de entrevistas.
 **13/05/16**: Se completo el PGP de riesgos.
 
 **17/05/16**: Se agregaron algunos detalles en el documento de Diseño de Interfaz
+
+**19/05/16**: Se enviaron los documentos completos al cliente.
