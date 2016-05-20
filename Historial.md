@@ -49,3 +49,5 @@ del sistema en la etapa de entrevistas.
 **17/05/16**: Se agregaron algunos detalles en el documento de Diseño de Interfaz
 
 **19/05/16**: Se enviaron los documentos completos al cliente.
+
+**20/05/16**: El equipo se reunió con el cliente para planificar lo que seria el primer sprint. Se utilizo la tecnica de planning poker para darle puntajes a las historias de usuario a implementar.
