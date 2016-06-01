@@ -58,3 +58,5 @@ Scrum Team (Equipo):- Benitez, Doyel
                     - Goicoechea, Yamila
 
 **21/05/16**: Se agregaron 3 historias de usuario. Se puntuaron 12 historias, que pasaron a la pila Current de Pivotal.
+
+**30/05/16**: Se implementaron las historias de usuario, para la primer DEMO del sabado. 
