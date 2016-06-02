@@ -52,7 +52,7 @@ del sistema en la etapa de entrevistas.
 
 **20/05/16**: El equipo se reunió con el cliente para planificar lo que seria el primer sprint. Se utilizo la tecnica de planning poker para darle puntajes a las historias de usuario a implementar.
 Primer Sprint:
-Scrum Master (Jefe): Goicoechea, Yamila
+Scrum Master (Jefe): Benitez, Doyel
 Scrum Team (Equipo):- Benitez, Doyel
  	            - Aparicio, Nahuel
                     - Goicoechea, Yamila
