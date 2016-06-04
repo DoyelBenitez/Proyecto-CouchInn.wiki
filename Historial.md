@@ -60,3 +60,5 @@ Scrum Team (Equipo):- Benitez, Doyel
 **21/05/16**: Se agregaron 3 historias de usuario. Se puntuaron 12 historias, que pasaron a la pila Current de Pivotal.
 
 **30/05/16**: Se implementaron las historias de usuario, para la primer DEMO del sabado. 
+
+**4/06/16**: Se realizo la primer DEMO con el cliente. Se mostraron 12 historias de usuario, de la cuales el cliente rechazo 4, que seran corregidas para la segunda DEMO.
