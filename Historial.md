@@ -62,3 +62,10 @@ Scrum Team (Equipo):- Benitez, Doyel
 **30/05/16**: Se implementaron las historias de usuario, para la primer DEMO del sabado. 
 
 **4/06/16**: Se realizo la primer DEMO con el cliente. Se mostraron 12 historias de usuario, de la cuales el cliente rechazo 4, que seran corregidas para la segunda DEMO.
+
+**08/06/16**: El equipo se reunió para planificar lo que seria el segundo sprint. Se utilizo la tecnica de planning poker para darle puntajes a las historias de usuario a implementar. Se puntuaron 11 historias, que pasaron a la pila Current de Pivotal, junto a las 4 rechazadas en la primer DEMO.
+Segundo Sprint:
+Scrum Master (Jefe): Aparicio, Nahuel
+Scrum Team (Equipo):- Benitez, Doyel
+ 	            - Aparicio, Nahuel
+                    - Goicoechea, Yamila
