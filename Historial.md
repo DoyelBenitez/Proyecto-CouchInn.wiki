@@ -69,3 +69,5 @@ Scrum Master (Jefe): Aparicio, Nahuel
 Scrum Team (Equipo):- Benitez, Doyel
  	            - Aparicio, Nahuel
                     - Goicoechea, Yamila
+
+**21/06/16**: Se implementaron algunas historias de usuario, para la segunda DEMO del viernes.  
