@@ -1,4 +1,4 @@
-**18/03/16**: Nos reunimos por primera vez con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a completar el SRS.
+**18/03/16**: El equipo se reunio por primera vez con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a completar el SRS.
 
 **23/03/16**: El equipo se reunió para revisar y sacar conclusiones de la 1ra entrevista y armar las preguntas para la 2da entrevista. También se reviso el SRS
 
@@ -11,13 +11,13 @@
 **05/04/16**: Se envió la 3ra entrevista y cuestionario al cliente con el fin de obtener los últimos detalles
 del sistema en la etapa de entrevistas. 
 
-**06/04/16**: Hoy el equipo se reunió y se terminaron de acomodar los últimos detalles del SRS. Se revisaron y  sacaron conclusiones de la 3ra entrevista y del cuestionario enviadas al cliente. Se enviaron las entrevistas, cuestionario y el SRS al cliente.
+**06/04/16**: El equipo se reunió y se terminaron de acomodar los últimos detalles del SRS. Se revisaron y  sacaron conclusiones de la 3ra entrevista y del cuestionario enviadas al cliente. Se enviaron las entrevistas, cuestionario y el SRS al cliente.
 
-**13/04/16**: Reunión de grupo para repartir tareas para el encuentro con el cliente del 15/04/2016 y para corregir el SRS.
+**13/04/16**: El equipo se reunio para repartir las tareas para el encuentro con el cliente y corregir el SRS.
 
 **15/04/16**: Presentación del primer Modelo Conceptual de la base de datos del sistema y consulta de algunas historias de usuario al cliente.
 
-**16/04/16**: El equipo se reunió para terminar la re-entrega. Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección.
+**16/04/16**: El equipo se reunió para terminar la re-entrega (entrevistas y SRS). Se reviso nuevamente el SRS y se completo con las indicaciones dadas en la corrección.
 
 **17/04/16**:  Se corrigio el modelo conceptual y se armaron las historias de usuario (faltan completar algunas pruebas de aceptación)
 
