@@ -1,4 +1,3 @@
-
 **18/03/16**: Nos reunimos por primera vez con el cliente y le hicimos la primera entrevista. Terminada la entrevista se dividieron las tareas para empezar a completar el SRS.
 
 **23/03/16**: El equipo se reunió para revisar y sacar conclusiones de la 1ra entrevista y armar las preguntas para la 2da entrevista. También se reviso el SRS
@@ -48,7 +47,7 @@ del sistema en la etapa de entrevistas.
 
 **20/05/16**: El equipo se reunió con el cliente para planificar lo que seria el primer sprint. Se utilizo la tecnica de planning poker para darle puntajes a las historias de usuario a implementar.
 Primer Sprint:
-Scrum Master (Jefe): Benitez, Doyel
+**Scrum Master (Jefe): Benitez, Doyel**
 Scrum Team (Equipo):- Benitez, Doyel
  	            - Aparicio, Nahuel
                     - Goicoechea, Yamila
@@ -63,7 +62,7 @@ Scrum Team (Equipo):- Benitez, Doyel
 
 **08/06/16**: El equipo se reunió para planificar lo que seria el segundo sprint. Se utilizo la tecnica de planning poker para darle puntajes a las historias de usuario a implementar. Se puntuaron 11 historias, que pasaron a la pila Current de Pivotal, junto a las 4 rechazadas en la primer DEMO.
 Segundo Sprint:
-Scrum Master (Jefe): Aparicio, Nahuel
+**Scrum Master (Jefe): Aparicio, Nahuel**
 Scrum Team (Equipo):- Benitez, Doyel
  	            - Aparicio, Nahuel
                     - Goicoechea, Yamila
