@@ -48,9 +48,7 @@
 
 **20/05/16**: El equipo se reunió con el cliente para planificar lo que sería el primer sprint. Se utilizó la técnica de planning poker para darle puntajes a las historias de usuario a implementar.
 Primer Sprint: **Scrum Master (Jefe): Benitez, Doyel**
-Scrum Team (Equipo):- Benitez, Doyel
-- Aparicio, Nahuel  
-- Goicoechea, Yamila
+Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
 **21/05/16**: El equipo se reunió para implementar 3 nuevas historias de usuario, y cargarlas en Pivotal. Se puntuaron 12 historias, que pasaron a la pila Current de Pivotal.
 
@@ -66,9 +64,7 @@ Scrum Team (Equipo):- Benitez, Doyel
 
 **08/06/16**: El equipo se reunió para planificar lo que sería el segundo sprint. Se utilizó la técnica de planning poker para darle puntajes a las historias de usuario a implementar. Se puntuaron 11 historias, que pasaron a la pila Current de Pivotal, junto a las 4 rechazadas en la primer DEMO.
 Segundo Sprint: **Scrum Master (Jefe): Aparicio, Nahuel**
-Scrum Team (Equipo):- Benitez, Doyel
-- Aparicio, Nahuel
-- Goicoechea, Yamila
+Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
 **15/06/16**: Se implementaron 5 de 11 historias de usuario, para la segunda DEMO del viernes.  
 
@@ -80,8 +76,6 @@ Scrum Team (Equipo):- Benitez, Doyel
 
 **/06/16**: El equipo se reunió para planificar lo que sería el tercer sprint. Se utilizó la técnica de planning poker para darle puntajes a las historias de usuario a implementar. Se puntuaron 10 historias, que pasaron a la pula Current de Pivotal, junto a las 4 rechazadas en la segunda DEMO.
 Primer Sprint: **Scrum Master (Jefe): Goicoechea, Yamila** 
-Scrum Team (Equipo):- Benitez, Doyel
-- Aparicio, Nahuel
-- Goicoechea, Yamila
+Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
 **/07/16**:
