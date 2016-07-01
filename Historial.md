@@ -70,7 +70,7 @@ Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
 **21/06/16**: Se implementaron 8 de 11 historias de usuario, para la segunda DEMO del viernes. 
  
-**23/06/16**: Se terminó con la implementación de las historias de usuario (10 de 11), para la segunda DEMO del viernes. No se llegó a implementar la búsqueda de Couchs.
+**23/06/16**: Se terminó con la implementación de las historias de usuario (10 de 11), para la segunda DEMO del viernes y se modificaron las 4 rechazadas en la primer DEMO. No se llegó a implementar la búsqueda de Couchs.
 
  **24/06/16**: Se realizó la segunda DEMO con el cliente. Se mostraron 10 historias de usuario, además de las 4 rechazadas en la primer DEMO (ahora aceptadas). De las 10 historias el cliente rechazo 4 (realizar búsquedas, modificar Couch, comentar una publicación y responder un comentario) que serán corregidas para la tercer DEMO.
 
@@ -78,4 +78,4 @@ Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 Primer Sprint: **Scrum Master (Jefe): Goicoechea, Yamila** 
 Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
-**/07/16**:
+**30/06/16**: Se implementaron 2 de 10 historias de usuario, para la tercer DEMO del sábado.  
