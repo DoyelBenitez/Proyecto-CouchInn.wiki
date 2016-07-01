@@ -78,4 +78,8 @@ Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 Primer Sprint: **Scrum Master (Jefe): Goicoechea, Yamila** 
 Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
-**30/06/16**: Se implementaron 2 de 10 historias de usuario, para la tercer DEMO del sábado.  
+**01/07/16**: El equipo se reunió con el cliente para agregar 3 nuevas historias de usuario. Se puntuaron y se cargaron en el Pivotal, junto a las 10 puntuadas anteriormente.
+
+**02/07/16**: Se implementaron 2 de 13 historias de usuario, para la tercer DEMO del sábado. 
+
+**/07/16**: Se implementaron  de 13 historias de usuario, para la tercer DEMO del sábado. 
