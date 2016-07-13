@@ -75,13 +75,15 @@ Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
  **24/06/16**: Se realizó la segunda DEMO con el cliente. Se mostraron 10 historias de usuario, además de las 4 rechazadas en la primer DEMO (ahora aceptadas). De las 10 historias el cliente rechazo 4 (realizar búsquedas, modificar Couch, comentar una publicación y responder un comentario) que serán corregidas para la tercer DEMO.
 
 **29/06/16**: El equipo se reunió para planificar lo que sería el tercer sprint. Se utilizó la técnica de planning poker para darle puntajes a las historias de usuario a implementar. Se puntuaron 10 historias, que pasaron a la pila Current de Pivotal, junto a las 4 rechazadas en la segunda DEMO.
-Primer Sprint: **Scrum Master (Jefe): Goicoechea, Yamila** 
+Tercer Sprint: **Scrum Master (Jefe): Goicoechea, Yamila** 
 Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 
 **01/07/16**: El equipo se reunió con el cliente para agregar 3 nuevas historias de usuario. Se puntuaron y se cargaron en el Pivotal, junto a las 10 puntuadas anteriormente.
 
-**02/07/16**: Se implementaron 2 de 13 historias de usuario, para la tercer DEMO del sábado. 
+**02/07/16**: Se implementaron 2 de 13 historias de usuario, para la tercer DEMO del viernes. 
 
-**04/07/16**: Se implementaron 5 de 13 historias de usuario, para la tercer DEMO del sábado.
+**04/07/16**: Se implementaron 5 de 13 historias de usuario, para la tercer DEMO del viernes.
 
-**08/07/16**: Se implementaron 7 de 13 historias de usuario, para la tercer DEMO del sábado.
+**08/07/16**: Se implementaron 7 de 13 historias de usuario, para la tercer DEMO del viernes.
+
+**12/07/16**: Se implementaron  de 13 historias de usuario, para la tercer DEMO del viernes.
