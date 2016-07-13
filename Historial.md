@@ -87,3 +87,7 @@ Scrum Team (Equipo):-Benitez, Doyel -Aparicio, Nahuel -Goicoechea, Yamila
 **08/07/16**: Se implementaron 7 de 13 historias de usuario, para la tercer DEMO del viernes.
 
 **12/07/16**: Se implementaron  de 13 historias de usuario, para la tercer DEMO del viernes.
+
+**/07/16**: Se implementaron  de 13 historias de usuario, para la tercer DEMO del viernes.
+
+**/07/16**: 
